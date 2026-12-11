@@ -1,5 +1,7 @@
 # Mandi Data-Quality Audit Engine (SQL + DuckDB)
 
+[![Python CI](https://github.com/PritamPalit-official/mandi-data-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/mandi-data-quality/actions/workflows/ci.yml)
+
 > A metadata-driven **27-rule SQL data-quality audit engine** built on DuckDB and verified against an independent Pandas oracle across **26 planted defect types**.
 
 ---
@@ -66,6 +68,8 @@ Running the engine across `2,899` synthetic rows with `26` planted defect types 
 | **Onion** | 974 | 953 | 2.16% | 1,823.46 | **1,658.19** | 1,648.96 | 1,649.02 |
 | **Potato** | 979 | 956 | 2.35% | 1,465.55 | **1,326.54** | 1,323.06 | 1,322.62 |
 | **Tomato** | 946 | 931 | 1.59% | 2,671.15 | **2,222.98** | 2,199.95 | 2,198.90 |
+
+![DQ Distortion Reduction and Top Failing Rules](images/dq_audit_summary.png)
 
 ---
 
